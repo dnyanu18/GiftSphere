@@ -1,0 +1,153 @@
+.results-header {
+  margin-bottom: 30px;
+}
+
+.back-link {
+  background: none;
+  border: none;
+  color: #3b82f6;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.results-main-card {
+  background: white;
+  max-width: 700px;
+  border-radius: 16px;
+  padding: 32px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.poll-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #f1f5f9;
+  padding-bottom: 15px;
+}
+
+.poll-info h3 {
+  font-size: 22px;
+  color: #1e293b;
+}
+
+.total-badge {
+  background: #f1f5f9;
+  color: #64748b;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.votes-visualization {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.vote-item {
+  width: 100%;
+}
+
+.vote-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.option-name {
+  color: #1e293b;
+}
+
+.vote-count {
+  color: #64748b;
+}
+
+/* Progress Bar Styling */
+.progress-bar-bg {
+  width: 100%;
+  height: 10px;
+  background: #f1f5f9;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #cbd5e1; /* Default grey for non-winners */
+  border-radius: 10px;
+  transition: width 0.6s ease-in-out;
+}
+
+/* Winner Highlighting */
+.is-winner .option-name {
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+.is-winner .progress-fill {
+  background: linear-gradient(90deg, #3b82f6, #1e3a8a);
+}
+
+/* Celebration Banner */
+.celebration-banner {
+  margin-top: 40px;
+  background: #eff6ff;
+  border: 1.5px solid #bfdbfe;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.winner-icon {
+  font-size: 30px;
+}
+
+.winner-text {
+  flex: 1;
+}
+
+.winner-text p {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #3b82f6;
+  letter-spacing: 1px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.winner-text h4 {
+  font-size: 18px;
+  color: #1e3a8a;
+}
+
+.assign-btn {
+  background: #1e3a8a;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.assign-btn:hover {
+  background: #1e40af;
+}
+
+.empty-results {
+  text-align: center;
+  padding: 60px;
+  background: white;
+  border-radius: 16px;
+  border: 1px dashed #cbd5e1;
+}

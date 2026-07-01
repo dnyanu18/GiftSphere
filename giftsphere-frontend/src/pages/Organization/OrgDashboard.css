@@ -1,0 +1,120 @@
+/* Layout & Container */
+.dashboard-wrapper {
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+.dashboard-container {
+  display: flex;
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 32px 40px;
+}
+
+/* Admin Header */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 45px; /* Increased margin since stats are gone */
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.header-info h2 {
+  font-size: 26px;
+  color: #1e293b;
+  font-weight: 700;
+  margin: 0;
+}
+
+.header-info p {
+  color: #64748b;
+  font-size: 15px;
+  margin-top: 5px;
+}
+
+.add-hr-btn {
+  background: #1e3a8a;
+  padding: 12px 24px;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-hr-btn:hover {
+  background: #1e40af;
+  transform: translateY(-2px);
+}
+
+/* Admin Cards Grid */
+.admin-action-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.admin-card {
+  background: white;
+  padding: 32px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.admin-card:hover {
+  transform: translateY(-5px);
+  border-color: #3b82f6;
+  box-shadow: 0 12px 24px rgba(0,0,0,0.05);
+}
+
+.admin-card-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.admin-icon {
+  font-size: 24px;
+  background: #f1f5f9;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.admin-card h4 {
+  font-size: 19px;
+  margin: 0;
+  color: #1e293b;
+}
+
+.admin-card p {
+  font-size: 15px;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.action-arrow {
+  position: absolute;
+  right: 32px;
+  top: 32px;
+  color: #cbd5e1;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.admin-card:hover .action-arrow {
+  color: #3b82f6;
+  transform: translateX(5px);
+}

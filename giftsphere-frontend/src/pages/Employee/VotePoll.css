@@ -1,0 +1,181 @@
+.vote-header {
+  margin-bottom: 30px;
+}
+
+.back-link {
+  background: none;
+  border: none;
+  color: #3b82f6;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.vote-main-container {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.vote-card {
+  flex: 2;
+  background: white;
+  padding: 35px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.poll-title-area {
+  margin-bottom: 30px;
+}
+
+.poll-badge {
+  background: #dcfce7;
+  color: #166534;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.poll-title-area h3 {
+  font-size: 24px;
+  color: #1e293b;
+}
+
+.options-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+/* Option Card Styling */
+.vote-option-card {
+  border: 2px solid #f1f5f9;
+  border-radius: 12px;
+  padding: 18px 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.vote-option-card:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+.vote-option-card.selected {
+  border-color: #3b82f6;
+  background: #eff6ff;
+}
+
+.vote-option-card input[type="radio"] {
+  display: none; /* Hide original radio button */
+}
+
+.option-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.radio-custom {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #cbd5e1;
+  border-radius: 50%;
+  position: relative;
+}
+
+.selected .radio-custom {
+  border-color: #3b82f6;
+}
+
+.selected .radio-custom::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: #3b82f6;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.option-text {
+  font-size: 16px;
+  font-weight: 500;
+  color: #334155;
+}
+
+.selected .option-text {
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+/* Button Styling */
+.submit-vote-btn {
+  width: 100%;
+  padding: 15px;
+  background: #1e3a8a;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-vote-btn:hover:not(.disabled) {
+  background: #1e40af;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(30, 58, 138, 0.2);
+}
+
+.submit-vote-btn.disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+}
+
+/* Sidebar Info */
+.vote-info-side {
+  flex: 1;
+  background: #f1f5f9;
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 4px solid #3b82f6;
+}
+
+.vote-info-side h4 {
+  color: #1e3a8a;
+  margin-bottom: 12px;
+}
+
+.vote-info-side p {
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* Empty State */
+.empty-state-card {
+  text-align: center;
+  padding: 60px;
+  background: white;
+  border-radius: 16px;
+  border: 1px dashed #cbd5e1;
+}
+
+.empty-icon {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 15px;
+}
